@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "LiveAssist Pro",
+    "slug": "liveassist-pro",
+    "version": "3.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#060d18"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.liveassist.pro",
+      "infoPlist": {
+        "NSCameraUsageDescription": "LiveAssist Pro needs your camera to watch what you're working on and provide real-time guidance.",
+        "NSMicrophoneUsageDescription": "LiveAssist Pro needs your microphone so you can speak with the AI agent hands-free."
+      }
+    },
+    "android": {
+      "package": "com.liveassist.pro",
+      "permissions": ["CAMERA", "RECORD_AUDIO"]
+    },
+    "web": {
+      "bundler": "webpack",
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      ["expo-camera", {
+        "cameraPermission": "LiveAssist Pro needs your camera to watch what you're working on."
+      }],
+      ["expo-av", {
+        "microphonePermission": "LiveAssist Pro needs your microphone for hands-free voice guidance."
+      }]
+    ]
+  }
+}
